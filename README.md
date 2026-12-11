@@ -10,7 +10,7 @@ This repository combines two complete, end-to-end implementations of symbolic AI
 
 ## Live Demo
 
-- **Live AI Music Studio (GitHub Pages):** _Link will be added after deployment_
+- **Live AI Music Studio (GitHub Pages):** [https://vaibhavv0808.github.io/CodeAlpha_MusicGenerationWithAI/](https://vaibhavv0808.github.io/CodeAlpha_MusicGenerationWithAI/)
 
 ---
 
