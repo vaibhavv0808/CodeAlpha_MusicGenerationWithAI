@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+data/processed_data.pkl
+models/*.pt
+output/*.wav
+*.tmp
+.DS_Store
+Thumbs.db
